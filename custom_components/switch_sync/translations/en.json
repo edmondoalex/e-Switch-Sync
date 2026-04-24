@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Switch Sync",
+        "data": {
+          "name": "Name",
+          "master": "Master switch",
+          "create_virtual": "Create virtual switch",
+          "verify_delay": "Verify delay (seconds)",
+          "resync_interval": "Periodic resync interval (seconds)",
+          "slaves": "Slave switch(es)"
+        },
+        "errors": {
+          "same_entity": "Master cannot also be a slave",
+          "no_slaves": "Select at least one slave"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Switch Sync options",
+        "data": {
+          "name": "Name",
+          "master": "Master switch",
+          "create_virtual": "Create virtual switch",
+          "verify_delay": "Verify delay (seconds)",
+          "resync_interval": "Periodic resync interval (seconds)",
+          "slaves": "Slave switch(es)"
+        },
+        "errors": {
+          "same_entity": "Master cannot also be a slave",
+          "no_slaves": "Select at least one slave"
+        }
+      }
+    }
+  }
+}
